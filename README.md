@@ -5,12 +5,12 @@ This is my submission for the Cloud Native Computing course. It contains two con
 ## 1. Next.js Frontend
 Running on Port 3000 (mapped to 4000).
 
-![Frontend Screenshot](./screenshots/frontend-proof.png)
+![Frontend Screenshot](./screenshots/frontend.png)
 
 ## 2. Node.js API
 Running on Port 4000 (mapped to 5000).
 
-![API Screenshot](./screenshots/api-proof.png)
+![API Screenshot](./screenshots/api.png)
 
 ## How to Run
 
